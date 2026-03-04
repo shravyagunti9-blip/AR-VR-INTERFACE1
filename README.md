@@ -18,4 +18,4 @@ Users can interact with the object by moving, rotating, and resizing it accordin
 
 The main purpose of this screen is to provide a realistic and interactive AR experience, improving user decision-making and enhancing the overall user experience.
 
-OUTPUT:
+OUTPUT:<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/386b5fc0-1e47-4300-92fd-c962018c95c7" />
